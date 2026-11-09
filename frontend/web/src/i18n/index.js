@@ -10,7 +10,7 @@ const i18n = createI18n({
   messages: { zh }
 });
 
-export const $t = (key) => i18n.global.t(key);
+export const $t = (key, ...args) => i18n.global.t(key, ...args);
 
 export const languageOptions = [
   { value: LanguageEnum.ZH, label: '简体中文' },
