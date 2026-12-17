@@ -24,7 +24,6 @@ Quick Admin：FastAPI + Vue3 的前后端分离管理后台。
 
 ## 前端约定（frontend/web）
 
-- 从参考项目移植时，所有 **`fa` 前缀一律改为 `qa` 前缀**（组件、类名、资源名）；参考项目的 `xxx/index.ts` 结构移植时**扁平为 `xxx.js`**。
 - 组件目录：`src/components`、`src/layouts`、各视图 `components/` 由 unplugin 自动注册，模板中直接用 `<QaXxx />`，无需手动 import。
 - **枚举归 `src/enums/`、常量归 `src/constants/`**，业务代码不内联魔法值。
 - **zh.json 以外语种的语言文件一律由 `pnpm run i18n` 脚本（`frontend/web/scripts/create-i18n/`，百度翻译）增量生成，不手工翻译或新建**；百度凭据配置在脚本目录 config.js。
